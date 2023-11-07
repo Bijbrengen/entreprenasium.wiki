@@ -1,9 +1,8 @@
 # ONDERNEMEND LEREN
 ## als afdeling binnen de eigen school
 
-![ONDERNEMEND LEREN](https://www.youtube.com/watch?v=lFJwLtoHhxg)
-
 Dit is de Nederlandse wiki van het [entreprenasium](http://wwww.entreprenasium.nl/).
+Voor een meer beeldende weergave van het entreprenasium zie het [Youtube kanaal](https://www.youtube.com/@entreprenasium). 
 
 ## Waarom?
 Het entreprenasium is een onderwijsinnovatie, gedragen door leerlingen en docenten, om ondernemend leren vorm te geven. Leerlingen en docenten vertrekken daarbij vanuit hun passies en ontwikkelen hun talenten. Ze mogen eigenaarschap zijn van hun eigen leren en onderwijs, mits ze deze vrijheid ondernemend oppakken. Deze onderwijsmethode zorgt ervoor dat leerlingen en docenten al doende de 21st-century-skills onder de knie krijgen en zich als verantwoordelijk en ondernemend wereldburger ontwikkelen. 
