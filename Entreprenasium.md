@@ -65,3 +65,16 @@ Het **WAT** van het entreprenasium is verwoord in zogenaamde challenges. Deze ch
 
 ### Stakeholders
 Het **WIE** van het entreprenasium zijn de stakeholders/relaties en hun kenmerken (passies en talenten). Een van de stakeholders zijn de daadwerkelijke gebruikers van het entreprenasium, namelijk de entreprenasiasten, de intrapreneurs en de scholen. Op het entreprenasium wordt de uniciteit van elk van de stakeholders, zijn persoonlijk verhaal, uitgedrukt in persoonlijke passies, talenten en concepten.
+
+## Waarmee?
+### Projecten
+De drijvende kracht achter het entreprenasium is het zelf bedenken, opzetten en uitvoeren van projecten. Dit is niet hetzelfde als projectonderwijs, want de leerlingen van het entreprenasium bedenken de projecten zelf. Ondernemende mensen willen en kunnen dit gedurende hun hele schoolcarrière doen, omdat ze initiatiefrijk zijn en graag zelf creatief nadenken over de beste aanpak. Dit lijkt een subtiele nuance, maar heeft grote gevolgen voor de didactiek. Het zorgt ervoor dat leerlingen zich ontwikkelen tot een 'studax', iemand die zijn eigen leren kan vormgeven en sturen. Ze willen aan de samenleving laten zien wat hun waarde is als ze hun eigen pad kiezen. Dat betekent ook dat ze een vurige wens hebben om een eigen onderneming te starten, een wens die ze vervolgens verbinden aan wat ze moeten leren voor hun examen. Het **HOE** van het entreprenasium zijn daarom de [projecten](http://www.entreprenasium.nl/elo/course/index.php?categoryid=6). In projecten organiseren we alles wat we gebruiken. Projecten werken de strategie uit die gekozen is om een uitdaging waar te maken. Daarvoor kunnen verschillende soorten [gidsen](http://www.entreprenasium.nl/elo/course/index.php?categoryid=5) en tactieken worden ingezet.
+
+### Partners
+De Rabobank heeft in 2011 een organisatieadviseur ter beschikking gesteld die de scholen die een entreprenasium invoeren adviseerde zich te verenigen in een coöperatie. In juli 2012 werd door deze scholen de Coöperatieve Vereniging Entreprenasium U.A. opgericht met als doel de krachten te bundelen. Sindsdien mogen alleen de leden van de CVE zich in het voortgezet onderwijs entreprenasium noemen. De start van een kleine pilotschool heeft geleid tot een coöperatieve vereniging van vele entreprenasia die regionaal in kringen samenwerken.
+
+De ontwikkeling van het entreprenasium concept wordt ondersteund door het ministerie van Onderwijs, Cultuur en Wetenschap, aanvankelijk door een ambassadeur beschikbaar te stellen voor het opzetten van het project 'Jij de Baas'. Later, in 2011, ontving het entreprenasium subsidie van het Agentschap NL[^1]. De CVE heeft als een van haar eerste doelen gesteld om doorlopende leerlijnen van basisonderwijs tot en met hoger onderwijs te creëren. Hiervoor zijn verschillende samenwerkingsverbanden aangegaan met het basis-, beroeps- en hoger onderwijs. Het bestuur van de CVE wordt gevormd door afgevaardigden uit de entreprenasia, wiens besluiten worden uitgevoerd door een bedrijfsbureau bestaande uit ondernemers. Ben Woldring, een internetondernemer die op 13-jarige leeftijd begon met de website Bellen.com, is ambassadeur van het entreprenasium[^2].
+
+[^1]: Agentschap NL 2012
+[^2]: Besturenraad 2010
+
