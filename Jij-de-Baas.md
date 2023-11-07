@@ -20,7 +20,7 @@ Wil jij graag de baas zijn? Onderneem je graag actie met zelf bedachte ideeën? 
 
 ### Ondernemende activiteiten
 
-![Jij de Baas op de markt in Emmen voor Amnesty International](Image:Jij_de_Baas_Markt_Emmen_Amnesty_International.jpg)
+![Jij de Baas op de markt in Emmen voor Amnesty International](https://upload.wikimedia.org/wikipedia/commons/5/55/Jij_de_Baas_Markt_Emmen_Amnesty_International.jpg)
 
 Jij de Baas bestaat uit een serie lessen waarin het maatschappelijk ondernemend leren centraal staat. In het project verdiepen de deelnemers zich in verschillende Goede Doelen en kiezen, op basis van eigen passie, een goed doel waarvoor zij zich willen inzetten. Vervolgens is het de bedoeling dat ze ondernemend een zelfbedachte en originele actie opzetten waarin het gekozen goede doel wordt geholpen. Men kan de activiteiten borgen en erop reflecteren middels een online logboek.
 
