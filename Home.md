@@ -12,7 +12,7 @@ Het entreprenasium is een onderwijsinnovatie, gedragen door leerlingen en docent
 Van een entreprenasium kan men spreken als binnen een eigen afdeling leerlingen, docenten en de schoolleiding zich minimaal een dag in de week richten op ondernemend leren.
 
 ## Hoe?
-![Hoe implementeer je een entreprenasium via Jij de Projecten](Link_to_image)
+![Hoe implementeer je een entreprenasium via Jij de Projecten](https://upload.wikimedia.org/wikipedia/commons/a/a4/Map_You_the_Projects_Schedule_NL.png)
 
 Een beproefde wijze om de implementatie van een entreprenasium te bereiken is door het jaarlijks uitvoeren van de Jij de Projecten onder leiding van leerlingen van het entreprenasium:
 
