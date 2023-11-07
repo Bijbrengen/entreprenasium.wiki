@@ -33,9 +33,6 @@ Het Jij de Baas project kent 12 concrete fasen. De fasen worden ondersteund door
 - **Speeddate**: In korte gesprekken in een grote zaal helpen ervaren ondernemers leerlingen bij het verder vormgeven van hun plannen.
 - **Startersdag**: Tijdens de Startersdag komt de Kamer van Koophandel leerlingen onder meer helpen bij het (fictief) inschrijven van hun bedrijf en het kiezen van een bedrijfsvorm.
 - **Handelsbeurs**: Op de handelsbeurs laten leerlingen op hun eigen stand zien wat ze van plan zijn en proberen ze deals te sluiten met sponsoren.
-- **Presentaties voor een jury**: In een aantal rondes pitchen de leerlingen hun plan voor een kritische jury.
-- **Uitvoeren van het Plan**: Na goedkeuring van het plan door de jury voeren de leerlingen het uit.
-- **Afsluiting**: Een feestelijke bijeenkomst waarbij de resultaten worden gevierd.
 
 ### Prijzen
 
