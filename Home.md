@@ -30,9 +30,3 @@ Het entreprenasium concept is geheel online te volgen.
 
 ### Partners
 Daarnaast werkt het entreprenasium samen met betrouwbare partners.
-
-### Middelen
-![Hoe kun je jezelf trainen in ondernemend leren?](Link_to_image)
-
-Beschikbaar op dit moment
-* [Video's](Link_to_videos)
