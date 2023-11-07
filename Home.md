@@ -15,11 +15,11 @@ Van een entreprenasium kan men spreken als binnen een eigen afdeling leerlingen,
 
 Een beproefde wijze om de implementatie van een entreprenasium te bereiken is door het jaarlijks uitvoeren van de Jij de Projecten onder leiding van leerlingen van het entreprenasium:
 
-1. [Jij de Baas](Link_to_project) *
-2. [Jij de Intrapreneur](Link_to_project) *
-3. [Jij de Wereldburger](Link_to_project) *
-4. [Jij de Maatschappij](Link_to_project) +
-5. [Jij de School](Link_to_project) +
+1. [Jij de Baas](Jij de Baas) *
+2. [Jij de Intrapreneur](Jij de Intrapreneur) *
+3. [Jij de Wereldburger](Jij de Wereldburger) *
+4. [Jij de Maatschappij](Jij de Maatschappij) +
+5. [Jij de School](Jij de School) +
 
 (*) Aanrader bij het implementeren van een entreprenasium
 (+) Optioneel bij het verder upgraden van een entreprenasium
