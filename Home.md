@@ -1,7 +1,7 @@
 # ONDERNEMEND LEREN
 ## als afdeling binnen de eigen school
 
-Dit is de Nederlandse wiki van het [entreprenasium](http://wwww.entreprenasium.nl/).
+Dit is de Nederlandse wiki van het [entreprenasium](Entreprenasium).
 Voor een meer beeldende weergave van het entreprenasium zie het [Youtube kanaal](https://www.youtube.com/@entreprenasium). 
 Er is ook een boek geschreven over het entreprenasium op [Wikibooks](https://nl.wikibooks.org/wiki/Entreprenasium).
 
