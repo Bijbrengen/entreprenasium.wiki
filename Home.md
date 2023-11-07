@@ -1,0 +1,39 @@
+# ONDERNEMEND LEREN
+## als afdeling binnen de eigen school
+
+![ONDERNEMEND LEREN](https://www.youtube.com/watch?v=lFJwLtoHhxg)
+
+Dit is de Nederlandse wiki van het [entreprenasium](http://wwww.entreprenasium.nl/).
+
+## Waarom?
+Het entreprenasium is een onderwijsinnovatie, gedragen door leerlingen en docenten, om ondernemend leren vorm te geven. Leerlingen en docenten vertrekken daarbij vanuit hun passies en ontwikkelen hun talenten. Ze mogen eigenaarschap zijn van hun eigen leren en onderwijs, mits ze deze vrijheid ondernemend oppakken. Deze onderwijsmethode zorgt ervoor dat leerlingen en docenten al doende de 21st-century-skills onder de knie krijgen en zich als verantwoordelijk en ondernemend wereldburger ontwikkelen. 
+
+## Wat?
+Van een entreprenasium kan men spreken als binnen een eigen afdeling leerlingen, docenten en de schoolleiding zich minimaal een dag in de week richten op ondernemend leren.
+
+## Hoe?
+![Hoe implementeer je een entreprenasium via Jij de Projecten](Link_to_image)
+
+Een beproefde wijze om de implementatie van een entreprenasium te bereiken is door het jaarlijks uitvoeren van de Jij de Projecten onder leiding van leerlingen van het entreprenasium:
+
+1. [Jij de Baas](Link_to_project) *
+2. [Jij de Intrapreneur](Link_to_project) *
+3. [Jij de Wereldburger](Link_to_project) *
+4. [Jij de Maatschappij](Link_to_project) +
+5. [Jij de School](Link_to_project) +
+
+(*) Aanrader bij het implementeren van een entreprenasium
+(+) Optioneel bij het verder upgraden van een entreprenasium
+
+## Waarmee?
+### Online
+Het entreprenasium concept is geheel online te volgen.
+
+### Partners
+Daarnaast werkt het entreprenasium samen met betrouwbare partners.
+
+### Middelen
+![Hoe kun je jezelf trainen in ondernemend leren?](Link_to_image)
+
+Beschikbaar op dit moment
+* [Video's](Link_to_videos)
