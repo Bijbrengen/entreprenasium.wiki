@@ -8,7 +8,7 @@ Voor een meer beeldende weergave van het entreprenasium zie het [Youtube kanaal]
 Het entreprenasium is een onderwijsinnovatie, gedragen door leerlingen en docenten, om ondernemend leren vorm te geven. Leerlingen en docenten vertrekken daarbij vanuit hun passies en ontwikkelen hun talenten. Ze mogen eigenaarschap zijn van hun eigen leren en onderwijs, mits ze deze vrijheid ondernemend oppakken. Deze onderwijsmethode zorgt ervoor dat leerlingen en docenten al doende de 21st-century-skills onder de knie krijgen en zich als verantwoordelijk en ondernemend wereldburger ontwikkelen. 
 
 ## Wat?
-Van een entreprenasium kan men spreken als binnen een eigen afdeling leerlingen, docenten en de schoolleiding zich minimaal een dag in de week richten op ondernemend leren.
+Van een entreprenasium kan men spreken als binnen een eigen afdeling leerlingen, docenten en de schoolleiding zich minimaal een dag in de week richten op ondernemend leren. Het entreprenasium stelt geen eisen aan hoe men doet! Wel streven de leerlingen naar de leerdoelen, de docenten naar de trainingsdoelen en de school naar de implementatiedoelen van ondernemend leren.
 
 ## Hoe?
 ![Hoe implementeer je een entreprenasium via Jij de Projecten](https://upload.wikimedia.org/wikipedia/commons/a/a4/Map_You_the_Projects_Schedule_NL.png)
