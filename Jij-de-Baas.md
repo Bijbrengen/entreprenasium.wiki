@@ -12,7 +12,7 @@ Het doel van Jij de Baas is dat leerlingen een vrijwillige praktische bijdrage k
 
 ### Inspiratie
 
-![Deelnemer aan Jij de Baas lachend](Image:Jij_de_Baas_Leerling_Lachend.png)
+![Deelnemer aan Jij de Baas lachend](https://upload.wikimedia.org/wikipedia/commons/2/22/Jij_de_Baas_Leerling_Lachend.png)
 
 Wil jij graag de baas zijn? Onderneem je graag actie met zelf bedachte ideeën? Wil je wat verdienen voor jezelf en anderen? Met “Jij de Baas” krijgen leerlingen en docenten betrouwbare antwoorden op deze vragen. In het onderwijsprijswinnende project Jij de Baas ondernemen leerlingen een goed idee voor een [goed doel](http://www.educaided.org/nieuws/40-jij-de-baas). Leerlingen, docenten en de school verkennen op deze inspirerende manier of ondernemend leren bij hen past.
 
